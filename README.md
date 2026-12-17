@@ -1,18 +1,21 @@
 # HEART: Health Events & Activity Reporting Tool
 
-<img width="977" height="837" alt="2 2 0 0" src="https://github.com/user-attachments/assets/71970fab-e699-41d9-b388-20340bb208a5" />
+<img width="957" height="843" alt="2 2 0 1" src="https://github.com/user-attachments/assets/ef6d8f37-505a-4cf0-8767-06e229a10890" />
 
 HEART by Metadata Forensics - a free-to-use tool parsing Apple Health and Fitness application data in a forensic manner!
 
 # Newest Features:
 
-**Version 2.2.0.0** introduces new PDF reporting capabilities:
+**Version 2.2.0.1** 
+
+Updates the PDF reporting capabilities:
 
 - **Enhanced PDF Reports**
-    - PDF reports now include a cover page and page numbers.
-    - Selections from multiple artifacts can now be combined into a single PDF report.
+    - Added a new **Case Information** window to add Case Name, Examiner Name, Agency/Office, and Evidence Item/Number.
+    - Introduced a **dynamic Cover Page** that automatically displays only the fields containing entered information and includes the date the report was generated.
 
 # Prior Update Features:
+- Version 2.2.0.0 introduced updated PDF formatting and the ability to combine multiple artifact selections into a single PDF report.
 - Version 2.1.0.2 added Medical ID Data, Handwashing, Toothbrushing, and Electrocardiograms - ECG artifacts.
 - Version 2.1.0.0 added Date & Time Filtering, enhanced Artifact Selection, HTML improvements, and artifacts: Walking Step Length, Double Support Time, Walking Asymmetry, Walking Steadiness, Symptoms, Environmental Sound Reduction, Environmental Sound Reduction – Details.
 
